@@ -46,7 +46,7 @@ In ChatGPT's connector settings, add a custom connector with the URL `https://ap
 
 ## Agents with a wallet: x402
 
-An agent with no account can buy one search or one page read at a time in USDC on Base, Arbitrum or Polygon. Call `GET https://api.specstream.ai/v1/web-search?q=...` with no key, take the `402` and its `PAYMENT-REQUIRED` header, sign it with any x402 v2 client and send the request again. A fast search costs $0.002 this way. [`x402/pay_per_call.py`](x402/pay_per_call.py) shows the handshake; the machine readable terms are at [api.specstream.ai/.well-known/x402](https://api.specstream.ai/.well-known/x402) and the guide at [specstream.ai/x402](https://specstream.ai/x402).
+An agent with no account can buy one search or one page read at a time in USDC on Base, Arbitrum or Polygon. Call `GET https://api.specstream.ai/v1/web-search?q=...` with no key, take the `402` and its `PAYMENT-REQUIRED` header, sign it with any x402 v2 client and send the request again. A fast search costs $0.002 this way. [`x402/pay_with_x402.py`](x402/pay_with_x402.py) pays for one search with the `x402` Python client; [`x402/pay_per_call.py`](x402/pay_per_call.py) and [`typescript/x402Handshake.ts`](typescript/x402Handshake.ts) show the handshake step by step; the machine readable terms are at [api.specstream.ai/.well-known/x402](https://api.specstream.ai/.well-known/x402) and the guide at [specstream.ai/x402](https://specstream.ai/x402).
 
 ## Prices
 
