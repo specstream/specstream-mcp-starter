@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "specstream": {
+      "command": "uvx",
+      "args": ["specstream-mcp-stdio"],
+      "env": { "SPECSTREAM_MCP_URL": "https://api.specstream.ai/mcp" }
+    }
+  }
+}

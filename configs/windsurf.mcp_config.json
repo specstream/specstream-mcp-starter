@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "specstream": {
+      "url": "https://api.specstream.ai/mcp",
+      "transport": "http",
+      "headers": {
+        "Authorization": "Bearer YOUR_SPECSTREAM_API_KEY"
+      }
+    }
+  }
+}
