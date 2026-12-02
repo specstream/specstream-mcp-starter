@@ -50,7 +50,7 @@ An agent with no account can buy one search or one page read at a time in USDC o
 
 ## Prices
 
-New accounts get $2 of free credit, which is 2,000 fast searches, with no card. Fast search is $1 per 1,000 calls at a 938 ms median. The Starter plan is $49 a month, all of it API credit. [specstream.ai/pricing](https://specstream.ai/pricing)
+New accounts get $2 of free credit, which is 2,000 fast searches, with no card. Fast search is $1 per 1,000 calls at a 938 ms median. The Monthly Pro Pass is $49 a month: 5,000 ready list rows a month and $49 of API credit. [specstream.ai/pricing](https://specstream.ai/pricing)
 
 ## Links
 
