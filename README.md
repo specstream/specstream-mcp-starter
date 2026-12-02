@@ -25,7 +25,7 @@ Put [`configs/cursor.mcp.json`](configs/cursor.mcp.json) in `~/.cursor/mcp.json`
 
 ## Windsurf
 
-Merge [`configs/windsurf.mcp_config.json`](configs/windsurf.mcp_config.json) into `~/.codeium/windsurf/mcp_config.json`.
+Open Cascade's MCP menu, choose Open MCP config file, and merge the `specstream` entry of [`configs/windsurf.mcp_config.json`](configs/windsurf.mcp_config.json). Windsurf fills `${env:SPECSTREAM_API_KEY}` in `serverUrl` and `headers` from your environment. Leave out `headers` to sign in with OAuth.
 
 ## Codex
 
@@ -50,7 +50,7 @@ An agent with no account can buy one search or one page read at a time in USDC o
 
 ## Prices
 
-New accounts get $2 of free credit, which is 2,000 fast searches, with no card. Fast search is $1 per 1,000 calls at a 938 ms median. The Monthly Pro Pass is $49 a month: 5,000 ready list rows a month and $49 of API credit. [specstream.ai/pricing](https://specstream.ai/pricing)
+New accounts get $2 of free credit, which is 2,000 fast searches, with no card. Fast search is $1 per 1,000 calls at a 937 ms median. The Monthly Pro Pass is $49 a month: 5,000 ready list rows a month and $49 of API credit. [specstream.ai/pricing](https://specstream.ai/pricing)
 
 ## Links
 
